@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>牦户又肥又厚_高原牦牛肉干_藏地牧场伴手礼</title>
+<meta name="description" content="牦户又肥又厚，源自青藏高原自有牧场的高原牦牛肉与牦奶制品品牌，坚持慢养慢制、厚切工艺，为城市餐桌带来醇厚踏实的藏地风味与伴手礼。">
+<meta name="keywords" content="牦户又肥又厚,牦牛肉,高原牧场,藏地伴手礼,厚切牛肉干">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="牦户又肥又厚_高原牦牛肉干_藏地牧场伴手礼">
+<meta property="og:description" content="高原自有牧场、慢养慢制，牦户又肥又厚把厚实的藏地风味带到城市餐桌。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --ink:#1f2a24;
+  --ink-soft:#4a5a51;
+  --brand:#2f6b52;
+  --brand-deep:#1d4a38;
+  --brand-light:#e4efe8;
+  --accent:#c9762f;
+  --accent-soft:#f7ece1;
+  --paper:#f6f8f5;
+  --card:#ffffff;
+  --line:#d8e2da;
+  --shadow:0 10px 30px rgba(31,42,36,.09);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.5px;}
+p{margin:0 0 1em;}
+.wrap{width:min(1140px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* 顶部条 */
+.topbar{
+  background:var(--brand-deep);
+  color:#dfeee6;
+  font-size:.82rem;
+  letter-spacing:.5px;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap;}
+.topbar span{opacity:.92}
+
+/* 导航 */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,248,245,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.25rem;font-weight:800;color:var(--brand-deep);
+  letter-spacing:2px;display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:14px;height:14px;border-radius:4px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+nav.mainnav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.mainnav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-soft);transition:.25s;
+}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);}
+nav.mainnav a.active{background:var(--brand);color:#fff;}
+.nav-tools{display:flex;align-items:center;gap:.5rem;}
+.btn{
+  cursor:pointer;border:1px solid transparent;border-radius:999px;
+  padding:.5rem 1.05rem;font-size:.9rem;font-family:inherit;
+  transition:.25s;background:var(--brand);color:#fff;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-deep);}
+.btn.ghost{background:transparent;border-color:var(--brand);color:var(--brand-deep);}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--brand-light);}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;font-size:1.1rem;color:var(--brand-deep);cursor:pointer;
+}
+
+/* 首屏 */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(20,45,34,.92) 0%,rgba(29,74,56,.78) 50%,rgba(47,107,82,.55) 100%),
+    url("https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero .wrap{padding:clamp(3.5rem,9vw,7rem) 0;}
+.hero-inner{max-width:640px;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:3px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+  padding:.3rem .9rem;border-radius:999px;margin-bottom:1.4rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.2rem);margin-bottom:1rem;}
+.hero h1 em{font-style:normal;color:#f3c99b;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#e6f1ea;max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem;}
+.hero-actions .btn{background:var(--accent);}
+.hero-actions .btn:hover,.hero-actions .btn:focus-visible{background:#a95f22;}
+.hero-actions .btn.ghost{border-color:rgba(255,255,255,.7);color:#fff;}
+.hero-actions .btn.ghost:hover,.hero-actions .btn.ghost:focus-visible{background:rgba(255,255,255,.16);}
+.hero-stats{display:flex;gap:clamp(1rem,4vw,3rem);margin-top:2.6rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#f3c99b;}
+.hero-stats div span{font-size:.85rem;color:#cfe0d6;letter-spacing:1px;}
+
+/* 通用区块 */
+section{padding:clamp(3rem,7vw,5rem) 0;}
+.sec-head{max-width:680px;margin-bottom:2.2rem;}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand-deep);}
+.sec-head p{color:var(--ink-soft);}
+.kicker{
+  font-size:.8rem;letter-spacing:3px;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;text-transform:uppercase;
+}
+
+/* 简介双栏 */
+.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;}
+.intro-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.intro-text h2{color:var(--brand-deep);}
+.tagrow{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem;}
+.tag{
+  font-size:.8rem;background:var(--brand-light);color:var(--brand-deep);
+  padding:.3rem .8rem;border-radius:999px;
+}
+
+/* 产品卡片 */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(31,42,36,.04);
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand);}
+.card img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.card-body{padding:1.2rem 1.3rem 1.5rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.12rem;color:var(--brand-deep);margin-bottom:.4rem;}
+.card-body p{font-size:.92rem;color:var(--ink-soft);flex:1;}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;font-size:.85rem;}
+.price{color:var(--accent);font-weight:700;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  transition:.2s;font-family:inherit;
+}
+.like-btn:hover,.like-btn:focus-visible{border-color:var(--accent);color:var(--accent);}
+.like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#a3521d;}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-soft);
+  transition:.2s;font-family:inherit;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin-bottom:1.2rem;}
+.empty-note{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* 工艺时间线 */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--brand-light);}
+.timeline li{list-style:none;position:relative;padding-bottom:1.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-2.05rem;top:.45rem;width:12px;height:12px;
+  background:var(--brand);border-radius:50%;border:3px solid var(--paper);
+}
+.timeline h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.25rem;}
+.timeline p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* 数据展示 */
+.stats-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#eaf4ee;border-radius:var(--radius);
+  padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+.stats-band strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:#f3c99b;}
+.stats-band span{font-size:.85rem;color:#c8ddd1;letter-spacing:1px;}
+
+/* 文章列表 */
+.articles{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;transition:.25s;
+}
+.article:hover{border-color:var(--brand);box-shadow:var(--shadow);}
+.article h3{font-size:1.05rem;color:var(--brand-deep);}
+.article p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.8rem;}
+.article time{font-size:.78rem;color:#8b9a92;letter-spacing:1px;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover,.faq-q:focus-visible{background:var(--brand-light);}
+.faq-q .sign{color:var(--accent);transition:transform .25s;flex-shrink:0;}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* 反馈表单 */
+.feedback-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;}
+.form-card label{display:block;font-size:.85rem;color:var(--ink-soft);margin:.9rem 0 .35rem;}
+.form-card input,.form-card textarea,.form-card select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;background:#fbfdfb;color:var(--ink);
+}
+.form-card input:focus,.form-card textarea:focus,.form-card select:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.form-msg{font-size:.85rem;color:var(--brand-deep);margin-top:.8rem;min-height:1.2em;}
+.contact-list{list-style:none;padding:0;margin:1rem 0 0;}
+.contact-list li{padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.93rem;color:var(--ink-soft);}
+.contact-list li strong{color:var(--brand-deep);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:none;place-items:center;box-shadow:var(--shadow);z-index:150;
+}
+.totop.show{display:grid;}
+
+/* 页脚 */
+footer{background:var(--brand-deep);color:#cfe0d6;padding:3rem 0 1.6rem;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer ul li{padding:.25rem 0;}
+footer a{color:#cfe0d6;}
+footer a:hover,footer a:focus-visible{color:#f3c99b;}
+.foot-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.15);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#a9c2b5;
+}
+.foot-share{display:flex;gap:.6rem;}
+.foot-share button{
+  background:rgba(255,255,255,.1);color:#eaf4ee;border:1px solid rgba(255,255,255,.25);
+  border-radius:999px;padding:.35rem .9rem;font-size:.8rem;cursor:pointer;font-family:inherit;
+}
+.foot-share button:hover,.foot-share button:focus-visible{background:rgba(255,255,255,.22);}
+
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .stats-band{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .nav-toggle{display:block;}
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;background:var(--paper);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.8rem 4vw 1.2rem;
+  }
+  nav.mainnav.open{display:block;}
+  nav.mainnav ul{flex-direction:column;gap:.2rem;}
+  nav.mainnav a{padding:.7rem .9rem;}
+  .intro-grid{grid-template-columns:1fr;}
+  .articles{grid-template-columns:1fr;}
+  .feedback-grid{grid-template-columns:1fr;}
+  .cards{grid-template-columns:1fr;}
+  .hero-stats{gap:1.4rem;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>高原直采 · 冷链直发 · 全国配送</span>
+    <span>牧场热线 400-806-2026 · 周一至周日 9:00-21:00</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="牦户又肥又厚 首页">牦户又肥又厚</a>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#story" class="active">品牌源起</a></li>
+        <li><a href="#products">厚实好物</a></li>
+        <li><a href="#craft">慢制工艺</a></li>
+        <li><a href="#journal">牧场手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与反馈</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn ghost" type="button" data-open-modal>预约牧场</button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-inner">
+        <span class="eyebrow">青藏高原 · 自有牧场</span>
+        <h1 id="hero-title">牦户又肥又厚，<br><em>厚的是肉，实的是心</em></h1>
+        <p class="lead">牦户又肥又厚生长在海拔三千米以上的高原牧场，用漫长的高寒冬日换来一身紧实肌理。我们只做一件事：把这份厚实，稳稳当当地送到你的餐桌与行囊。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#products">看看厚实好物</a>
+          <a class="btn ghost" href="#craft">了解慢制工艺</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3200m</strong><span>平均牧场海拔</span></div>
+          <div><strong>1800天</strong><span>自然生长周期</span></div>
+          <div><strong>72小时</strong><span>低温慢风干</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌源起 -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="intro-grid">
+        <div class="intro-text">
+          <p class="kicker">Brand Origin</p>
+          <h2 id="story-title">牦户又肥又厚从哪里来</h2>
+          <p>牦户又肥又厚这个名字，来自牧场老牧人一句朴素的评价。高原的冬天漫长，牦牛要在风雪里自己找草、自己抗寒，养足年岁的牛，肩背厚、肌肉实，圈里人便说“又肥又厚”——不是虚胖，是分量。</p>
+          <p>品牌从一间牧场合作社起步，把牧户分散的牦牛资源组织起来，统一饲养标准、统一屠宰分割、统一低温加工。我们希望“牦户又肥又厚”成为一句可验证的品质描述：看得见厚度，吃得出本味，也守得住高原的节律。</p>
+          <p>今天，牦户又肥又厚的高原牦牛肉、厚切牛肉干与牦奶制品，已通过冷链进入多个城市的家庭餐桌，也常被旅人当作藏地伴手礼带走。厚实，依然是唯一的标准。</p>
+          <div class="tagrow">
+            <span class="tag">自有牧场直供</span>
+            <span class="tag">厚切不拼接</span>
+            <span class="tag">低温慢风干</span>
+            <span class="tag">可溯源批次</span>
+          </div>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=1000&q=70" alt="高原牧场上成群的牦牛在草坡间缓慢觅食" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品 -->
+  <section id="products" aria-labelledby="products-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Signature Goods</p>
+        <h2 id="products-title">厚实好物，按需挑选</h2>
+        <p>从厚切牛肉干到牦奶酥，牦户又肥又厚的每一款都以“厚度”为第一判断标准。点击下方标签筛选，看看哪一款适合你的场合。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="产品筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="jerky" aria-pressed="false">厚切牛肉干</button>
+        <button class="chip" type="button" data-filter="meat" aria-pressed="false">鲜切牦牛肉</button>
+        <button class="chip" type="button" data-filter="dairy" aria-pressed="false">牦奶制品</button>
+        <button class="chip" type="button" data-filter="gift" aria-pressed="false">伴手礼盒</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部 6 款产品。</p>
+
+      <div class="cards" id="productCards">
+        <article class="card" data-cat="jerky">
+          <img src="https://images.unsplash.com/photo-1608039829572-78524f79c4c7?auto=format&fit=crop&w=800&q=70" alt="牦户又肥又厚高原厚切牦牛肉干切片摆盘" loading="lazy">
+          <div class="card-body">
+            <h3>高原厚切牦牛肉干</h3>
+            <p>顺纹厚切，72 小时低温风干，咬开是清晰的肉纤维。咸香克制，越嚼越有高原牧草的清甜回甘。</p>
+            <div class="card-meta">
+              <span class="price">¥ 68 / 200g</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-base="128">♡ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="meat">
+          <img src="https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=800&q=70" alt="鲜切牦牛肉纹理清晰的厚切肉块" loading="lazy">
+          <div class="card-body">
+            <h3>鲜切牦牛肩背肉</h3>
+            <p>取自肩背活动量大的部位，脂肪少、胶质足。适合炖煮与手抓，慢火两小时便是汤浓肉厚。</p>
+            <div class="card-meta">
+              <span class="price">¥ 138 / 500g</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-base="164">♡ 164</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dairy">
+          <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=70" alt="牦户又肥又厚牦牛奶制成的奶酥与奶片" loading="lazy">
+          <div class="card-body">
+            <h3>牦牛奶酥与奶片</h3>
+            <p>牦牛奶乳脂更饱满，慢火熬制后压成小块，入口先脆后化。办公室抽屉里的一口高原。</p>
+            <div class="card-meta">
+              <span class="price">¥ 45 / 150g</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-base="96">♡ 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift">
+          <img src="https://images.unsplash.com/photo-1549488497-6b6b1f0d8c2a?auto=format&fit=crop&w=800&q=70" alt="藏地伴手礼盒装牦牛肉干与牦奶片组合" loading="lazy">
+          <div class="card-body">
+            <h3>又肥又厚伴手礼盒</h3>
+            <p>厚切牛肉干、牦奶酥与一小罐牧场青稞茶同盒。送人不必解释太多，打开就有高原的味道。</p>
+            <div class="card-meta">
+              <span class="price">¥ 198 / 盒</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-base="210">♡ 210</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="jerky">
+          <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=800&q=70" alt="香辣口味牦牛肉干与辣椒香料搭配" loading="lazy">
+          <div class="card-body">
+            <h3>香辣厚切牛肉干</h3>
+            <p>在传统咸香基础上加入高原辣椒与花椒，辣度中等偏上。配茶、配酒都稳，厚度不减。</p>
+            <div class="card-meta">
+              <span class="price">¥ 72 / 200g</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-base="142">♡ 142</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dairy">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=70" alt="牦牛奶制成的酸奶碗与木勺" loading="lazy">
+          <div class="card-body">
+            <h3>牦牛奶原味酸奶</h3>
+            <p>零添胶、低温发酵，质地偏厚，酸度温和。冷链直达，适合早餐与午后加餐。</p>
+            <div class="card-meta">
+              <span class="price">¥ 26 / 杯</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-base="75">♡ 75</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">这个分类下的好物还在路上，先看看其他厚实之选吧。</p>
+    </div>
+  </section>
+
+  <!-- 工艺 -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Slow Craft</p>
+        <h2 id="craft-title">为什么牦户又肥又厚要慢慢做</h2>
+        <p>高原食材经不起急火。牦户又肥又厚把节奏放慢，是因为厚度来自时间，而不是添加剂。</p>
+      </div>
+      <div class="intro-grid">
+        <ul class="timeline">
+          <li>
+            <h3>01 牧场慢养</h3>
+            <p>牧户按季节转场，牦牛以天然牧草为主食，生长周期拉长，肌肉纤维更紧实，脂肪分布更均匀。</p>
+          </li>
+          <li>
+            <h3>02 低温分割</h3>
+            <p>屠宰后进入 0–4℃ 排酸间静置，再由师傅按纹理手工分割，避开筋膜，保证每一块的厚度一致。</p>
+          </li>
+          <li>
+            <h3>03 72 小时风干</h3>
+            <p>低温慢风干而不是高温烘烤，水分缓慢离开，肉香被锁在纤维里，切开断面依旧是完整的肉。</p>
+          </li>
+          <li>
+            <h3>04 批次溯源</h3>
+            <p>每批次记录牧场、分割日期与加工班组，扫码可查。厚实不该只是形容词，也应当能被核对。</p>
+          </li>
+        </ul>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=1000&q=70" alt="低温风干房里整齐悬挂的牦牛肉条" loading="lazy" style="border-radius:var(--radius);box-shadow:var(--shadow);width:100%;">
+        </figure>
+      </div>
+
+      <div class="stats-band" style="margin-top:2.6rem">
+        <div><strong>6 季</strong><span>牧草轮换周期</span></div>
+        <div><strong>0–4℃</strong><span>全程冷链区间</span></div>
+        <div><strong>4 道</strong><span>人工复检工序</span></div>
+        <div><strong>100%</strong><span>可溯源批次</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 牧场手记 -->
+  <section id="journal" aria-labelledby="journal-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Field Journal</p>
+        <h2 id="journal-title">牧场手记：高原上的厚实哲学</h2>
+        <p>写牦户又肥又厚，绕不开人、牛与季节。这里是几则来自牧场的观察与记录。</p>
+      </div>
+      <div class="articles">
+        <article class="article">
+          <h3>一头牦牛要走多少路，才长得厚</h3>
+          <p>高原草场稀疏，牦牛每天要走上数公里才能吃饱。正是这种日常的行走，让肩背与后腿的肌肉变得紧实有层次，也让“又肥又厚”成为可以吃出来的口感。</p>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+        </article>
+        <article class="article">
+          <h3>厚切的两个标准：厚度与纹理</h3>
+          <p>厚切不只是切得宽。顺纹切还是逆纹切，决定了一口咬下去是散还是韧。牦户又肥又厚的厚切牛肉干统一顺纹厚切，保留完整的肉纤维走向，嚼起来有层次而不柴。</p>
+          <time datetime="2026-11-02">2026 年 11 月 2 日</time>
+        </article>
+        <article class="article">
+          <h3>伴手礼不只要好看，还要经得起路途</h3>
+          <p>不少客人把牦户又肥又厚的礼盒带去外地。我们因此把内衬改成独立小包装，低温风干的牛肉干在常温下也能保持风味，长途携带不必担心受潮。</p>
+          <time datetime="2026-10-21">2026 年 10 月 21 日</time>
+        </article>
+        <article class="article">
+          <h3>为什么我们不追求“越瘦越好”</h3>
+          <p>完全无脂的牦牛肉口感容易发柴。牦户又肥又厚保留适量肌间脂肪，让风味更饱满。所谓厚实，是肌肉与脂肪各司其职，而不是单一指标的堆叠。</p>
+          <time datetime="2026-10-06">2026 年 10 月 6 日</time>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Questions</p>
+        <h2 id="faq-title">关于牦户又肥又厚，常被问到的事</h2>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>“又肥又厚”是什么意思，会太油吗？</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>“又肥又厚”是牧民对养足年岁、肌理紧实的牦牛的评价，指的是分量与厚度，并非高油脂。产品在分割时会去除多余脂肪，保留适量肌间脂肪以维持风味，整体口感扎实而不油腻。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>厚切牛肉干和普通牛肉干有什么不同？</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>厚切保留了更完整的肌肉纤维，需要更长时间低温风干才能稳定水分。牦户又肥又厚的厚切款不拼接、不注水，切开断面能看到清晰纹理，咀嚼时的层次感也更明显。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>生鲜牦牛肉如何配送与保存？</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>鲜切牦牛肉全程 0–4℃ 冷链配送，签收后建议立即冷藏或冷冻。若当天不食用，可真空分装后冷冻保存，建议三个月内食用完毕以保持最佳口感。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>礼盒可以定制与批量采购吗？</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>可以。牦户又肥又厚支持企业礼赠与婚庆伴手礼的批量定制，可在礼盒外封增加定制卡片与标签，起订量 30 盒。具体交期请通过联系表单或牧场热线沟通。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>可以到牧场实地参观吗？</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>牧场在每年 5 月至 10 月开放预约参观，需提前登记并遵守防疫与草场保护规定。点击页面右上角“预约牧场”即可提交信息，我们会电话确认行程。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系与反馈 -->
+  <section id="contact" aria-labelledby="contact-title" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Contact & Feedback</p>
+        <h2 id="contact-title">把你想说的话，留给牦户又肥又厚</h2>
+        <p>无论是采购咨询、礼盒定制还是口味建议，都欢迎留言。工作日 24 小时内回复。</p>
+      </div>
+      <div class="feedback-grid">
+        <form class="form-card" id="feedbackForm" novalidate>
+          <label for="fbName">称呼</label>
+          <input id="fbName" name="name" type="text" placeholder="怎么称呼你" autocomplete="name" required>
+          <label for="fbType">咨询类型</label>
+          <select id="fbType" name="type">
+            <option>产品与口味咨询</option>
+            <option>礼盒定制与团购</option>
+            <option>牧场参观预约</option>
+            <option>售后与建议</option>
+          </select>
+          <label for="fbText">留言内容</label>
+          <textarea id="fbText" name="message" rows="4" placeholder="写点什么，比如你希望的厚度、口味或收货城市" required></textarea>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          <button class="btn" type="submit" style="margin-top:.9rem">提交留言</button>
+        </form>
+        <div>
+          <h3 style="color:var(--brand-deep)">牧场与门店</h3>
+          <ul class="contact-list">
+            <li><strong>牧场合作热线</strong> 400-806-2026</li>
+            <li><strong>服务时间</strong> 周一至周日 9:00–21:00</li>
+            <li><strong>高原牧场</strong> 青海省海南州共和县牧区合作社（预约制）</li>
+            <li><strong>城市体验店</strong> 西宁市城西区冷湖路 18 号一层</li>
+            <li><strong>售后邮箱</strong> service@maohu-houhou.cn</li>
+          </ul>
+          <p style="font-size:.88rem;color:var(--ink-soft);margin-top:1rem">采购与礼盒批量定制建议至少提前 10 天沟通，以便安排低温风干与包装周期。</p>
+          <button class="btn ghost" type="button" data-copy style="margin-top:.4rem">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>牦户又肥又厚</h3>
+        <p style="color:#b9d0c3">高原自有牧场 · 慢养慢制 · 厚切不拼接。把可追溯的牦牛肉与牦奶制品，稳稳送到你的餐桌。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">品牌源起</a></li>
+          <li><a href="#products">厚实好物</a></li>
+          <li><a href="#craft">慢制工艺</a></li>
+          <li><a href="#journal">牧场手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系与反馈</a></li>
+          <li><a href="#contact">团购与礼盒定制</a></li>
+          <li><a href="#contact">冷链配送说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>分享给朋友</h3>
+        <p style="color:#b9d0c3">牦户又肥又厚，厚的是肉，实的是心。</p>
+        <div class="foot-share">
+          <button type="button" data-copy>复制链接</button>
+          <button type="button" data-share>生成分享提示</button>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 牦户又肥又厚 版权所有 · 高原牧场直供</span>
+      <span>牦牛肉 · 厚切牛肉干 · 牦奶制品 · 藏地伴手礼</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" type="button" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var mainnav = document.getElementById('mainnav');
+  if(toggle && mainnav){
+    toggle.addEventListener('click', function(){
+      var open = mainnav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '✕' : '☰';
+      toggle.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+    });
+    mainnav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainnav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* 导航选中态 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.mainnav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncActive(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* 产品筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productCards .card'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var f = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      var shown = 0;
+      cards.forEach(function(card){
+        var hit = (f === 'all') || card.getAttribute('data-cat') === f;
+        card.style.display = hit ? '' : 'none';
+        if(hit) shown++;
+      });
+      filterNote.textContent = '当前展示 ' + shown + ' 款产品。';
+      emptyNote.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = (on ? '♡ ' : '♥ ') + (on ? base : base + 1);
+      if(!on) showToast('已点赞，谢谢你的喜欢');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var open = q.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = null;
+        }
+      });
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.style.maxHeight = open ? null : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* 表单 */
+  var form = document.getElementById('feedbackForm');
+  var formMsg = document.getElementById('formMsg');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('fbName').value.trim();
+      var text = document.getElementById('fbText').value.trim();
+      if(!name || !text){
+        formMsg.textContent = '请填写称呼与留言内容，我们才好回复你。';
+        return;
+      }
+      formMsg.textContent = '已收到你的留言，' + name + '，我们会在 24 小时内回复。';
+      form.reset();
+      showToast('留言提交成功');
+    });
+  }
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', copyLink);
+  });
+
+  /* 分享提示 */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.share){
+        navigator.share({title:'牦户又肥又厚', text:'高原自有牧场，厚切不拼接。', url:url})
+          .catch(function(){ showToast('已备好链接，可直接复制分享'); });
+      } else {
+        showToast('分享链接：' + url);
+      }
+    });
+  });
+
+  /* 预约牧场弹窗 */
+  document.querySelectorAll('[data-open-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+      var sel = document.getElementById('fbType');
+      if(sel){
+        sel.value = '牧场参观预约';
+        document.getElementById('fbText').focus({preventScroll:true});
+      }
+      showToast('填写留言即可预约牧场参观');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "牦户又肥又厚",
+  "url": "https://www.maohu-houhou.cn/",
+  "description": "牦户又肥又厚是源自青藏高原自有牧场的高原牦牛肉与牦奶制品品牌，坚持慢养慢制与厚切工艺。",
+  "slogan": "厚的是肉，实的是心",
+  "foundingLocation": {
+    "@type": "Place",
+    "name": "青海省海南州共和县"
+  },
+  "logo": "https://www.maohu-houhou.cn/logo.png",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "“又肥又厚”是什么意思，会太油吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "“又肥又厚”是牧民对养足年岁、肌理紧实的牦牛的评价，指分量与厚度，并非高油脂。分割时去除多余脂肪，保留适量肌间脂肪维持风味。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "厚切牛肉干和普通牛肉干有什么不同？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "厚切保留更完整的肌肉纤维，需要更长时间低温风干。牦户又肥又厚的厚切款不拼接、不注水，切开断面能看到清晰纹理。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "生鲜牦牛肉如何配送与保存？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "鲜切牦牛肉全程 0–4℃ 冷链配送，签收后建议立即冷藏或冷冻。若当天不食用，可真空分装后冷冻保存。"
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
